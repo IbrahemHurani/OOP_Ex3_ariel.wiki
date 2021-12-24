@@ -4,7 +4,7 @@ assignment for weighted directed graph:
 an introduction for my algorthim:
 
 my algorthim implements the weighted directed graph in python the important important classes in my algorthim:
-* class Node:in the class implement the information for node the id and location the graph and weight.
+* class Node:in the class implement the information for node the id and location in the graph and weight.
 * class DiGraph: this class implements GraphInterface the function implements in this class 
 ```python
 1.def v_size(self) -> int:#this function return the size of nodes in the graph
