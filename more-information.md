@@ -1,4 +1,4 @@
-# information:
+# information
 
 in this page can found more information about the Graph:
 
