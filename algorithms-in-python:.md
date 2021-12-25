@@ -1,1 +1,0 @@
-* [code](https://github.com/IbrahemHurani/OOP_Ex3_ariel)
