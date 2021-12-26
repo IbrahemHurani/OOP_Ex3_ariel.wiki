@@ -15,7 +15,9 @@ the algorthim is complex with three classes and two interface
 * self.info
 * self.pos 
 ```
-2. class DiGraph implements GraphInterface with variables:
+2. class DiGraph implements GraphInterface and this class for bulid the graph like add node or remove node or add edge and remove edge
+
+variables:
 ```python
 * self.Nodes = {}
 * self.Edges = {}
@@ -37,7 +39,9 @@ def add_node(self, node_id: int, pos: tuple = None) -> bool:
 def remove_node(self, node_id: int) -> bool:
 def remove_edge(self, node_id1: int, node_id2: int) -> bool:
 ```
-3.class GraphAlgo implemets GraphAlgoInterface with variables:
+3.class GraphAlgo implemets GraphAlgoInterface and this class to know another information about the graph was build like a graph center or the short path in the graph and the Tsp 
+
+variables:
 ```python
 * self.graph
 ```
