@@ -18,6 +18,7 @@ the algorthim is complex with three classes and two interface
 2. class DiGraph implements GraphInterface and this class for bulid the graph like add node or remove node or add edge and remove edge
 
 variables:
+
 ```python
 * self.Nodes = {}
 * self.Edges = {}
